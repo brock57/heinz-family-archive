@@ -29,7 +29,7 @@ async function open_(pw,quiet){
   const ic=(document.querySelector('link[rel=icon]')||{}).outerHTML||'';const h=new TextDecoder().decode(pt).replace(/<head[^>]*>/i,m=>m+ic);document.open();document.write(h);document.close();
  }catch(e){try{localStorage.removeItem(K)}catch(_){}m.textContent=quiet?'':'That password didn\'t work. Please try again.';}
 }
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();open_(document.getElementById('pw').value)});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();open_(document.getElementById('pw').value.trim().toLowerCase())});
 let saved=null;try{saved=localStorage.getItem(K)}catch(e){}if(saved)open_(saved,true);
 })();
 </script></body></html>

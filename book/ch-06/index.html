@@ -30,6 +30,6 @@ async function open_(pw,quiet){const m=document.getElementById('msg');if(!quiet)
   document.title=doc.title;const js=[...doc.body.querySelectorAll('script')].map(s=>{s.remove();return s.textContent}).join('\n');
   document.body.innerHTML=doc.body.innerHTML;new Function(js)();
  }catch(e){if(!quiet){try{localStorage.removeItem(K)}catch(_){}}m.textContent=quiet?'':'That password didn\'t work. Please try again.'}document.documentElement.classList.remove('unlocking')}
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();open_(document.getElementById('pw').value)});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();open_(document.getElementById('pw').value.trim().toLowerCase())});
 let saved=null;try{saved=localStorage.getItem(K)}catch(e){}if(saved)open_(saved,true);})();
 </script></body></html>
