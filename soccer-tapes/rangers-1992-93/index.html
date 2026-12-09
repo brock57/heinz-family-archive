@@ -4,6 +4,7 @@
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTYgNiBRMzIgMCA1OCA2IEw1MiA1MCBRMzIgNjQgMTIgNTAgWiIgZmlsbD0iI2M4MTAyZSIgc3Ryb2tlPSIjZmZmNmU1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCdUaW1lcyBOZXcgUm9tYW4nLHNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjMwIiBmaWxsPSIjZmZmNmU1Ij41NzwvdGV4dD48L3N2Zz4=">
 <title>Rangers, 1992–93</title>
+<script>try{if(localStorage.getItem("familyfilm-pw"))document.documentElement.className="unlocking"}catch(e){}</script><style>html.unlocking #f{visibility:hidden}</style>
 <style id="lock">
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fbf8f3;color:#1f2a3a;font:17px/1.5 Georgia,serif;padding:16px;box-sizing:border-box}
 form{background:#fff;border:1px solid #e8e1d6;border-radius:14px;padding:28px 24px;max-width:380px;width:100%;text-align:center}
@@ -28,7 +29,7 @@ async function open_(pw,quiet){const m=document.getElementById('msg');if(!quiet)
   document.getElementById('lock').remove();doc.head.querySelectorAll('style').forEach(s=>document.head.append(s));
   document.title=doc.title;const js=[...doc.body.querySelectorAll('script')].map(s=>{s.remove();return s.textContent}).join('\n');
   document.body.innerHTML=doc.body.innerHTML;new Function(js)();
- }catch(e){if(!quiet){try{localStorage.removeItem(K)}catch(_){}}m.textContent=quiet?'':'That password didn\'t work. Please try again.'}}
+ }catch(e){if(!quiet){try{localStorage.removeItem(K)}catch(_){}}m.textContent=quiet?'':'That password didn\'t work. Please try again.'}document.documentElement.classList.remove('unlocking')}
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();open_(document.getElementById('pw').value.trim().toLowerCase())});
 let saved=null;try{saved=localStorage.getItem(K)}catch(e){}if(saved)open_(saved,true);})();
 </script></body></html>
